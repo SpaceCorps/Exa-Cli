@@ -1,18 +1,22 @@
-# Exa CLI (`exa`)
+# Exa CLI: AI web search from your terminal
+
+[![Exa CLI: AI web search from your terminal](docs/og-image.png)](https://spacecorps.github.io/Exa-Cli/)
 
 [![CI](https://github.com/SpaceCorps/Exa-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Exa-Cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Exa-Cli?color=brightgreen)](https://github.com/SpaceCorps/Exa-Cli/releases)
 
-A blazing-fast native command-line tool and agent interface for the [Exa](https://exa.ai) AI search API, written in Rust. Features YAML-first output optimized for terminal and LLM readability, raw JSON via `--json`, secure OS keystore credential storage, and multi-account support.
+**Exa CLI** is a command-line client for the [Exa](https://exa.ai) AI search API. Search the web, find similar pages, fetch page contents and get answers with sources, from a shell or an AI agent. It is one native Rust binary with YAML output by default, JSON with `--json`, API keys in the OS keystore and support for several accounts.
 
-Ported from the original C# prototype [`Exa.Console`](https://github.com/nielsbosma/Exa.Console) by Niels Bosma to high-performance native Rust under the [SpaceCorps](https://github.com/SpaceCorps) organization.
+Ported to Rust from the original C# prototype [`Exa.Console`](https://github.com/nielsbosma/Exa.Console) by Niels Bosma.
+
+[Install](#installation) · [Authentication](#authentication) · [Commands](#commands) · [Documentation](https://spacecorps.github.io/Exa-Cli/) · [AI agent guide](https://spacecorps.github.io/Exa-Cli/llms.txt)
 
 ---
 
 ## Features
 
-- ⚡ **Native Speed & Zero Dependencies:** Standalone static binary with 1–3 ms cold start times.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration:** API keys are stored in macOS Keychain, Windows DPAPI, or Linux Secret Service (`secret-tool`).
 - 🤖 **Agentic Protocol:** Clean YAML on stdout by default; structured JSON with `--json`; deterministic error envelopes on stderr with stable exit codes.
 - 👥 **Multi-Account Safety:** Configure multiple named accounts (`exa accounts add work`) and target them explicitly with `--account work` (`-a work`).
@@ -197,6 +201,19 @@ Full documentation, guides, and agent discovery manifests are available at:
 - [Full Agent Specification (llms-full.txt)](https://spacecorps.github.io/Exa-Cli/llms-full.txt)
 - [A2A Agent Card](https://spacecorps.github.io/Exa-Cli/.well-known/agent-card.json)
 - [AgentSkills Manifest](https://spacecorps.github.io/Exa-Cli/.well-known/agent-skills/index.json)
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Firecrawl CLI](https://github.com/SpaceCorps/Firecrawl-Cli) | Scrape, crawl and search the web through Firecrawl. |
+| [Tic CLI](https://github.com/SpaceCorps/Tic-Cli) | Swedish company, debtor, vehicle and bankruptcy data from TIC. |
+| [Stack Overflow CLI](https://github.com/SpaceCorps/Stackoverflow-Cli) | Questions, tags and answers from Stack Overflow via Apify. |
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
